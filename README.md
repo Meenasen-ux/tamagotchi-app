@@ -1,4 +1,4 @@
-# Tamagotchi — Streamlit (Python-only)
+# Tamagotchi - Streamlit (Python-only)
 
 A modular Tamagotchi built with Streamlit, Pillow, and sqlite3. Features:
 - Pixel-art pet graphics generated with Pillow (animated GIF)
